@@ -1,7 +1,7 @@
 package com.adnan.auctionproject.Service;
 
-import com.adnan.auctionproject.DTOs.BidRequest;
-import com.adnan.auctionproject.DTOs.BidResponse;
+import com.adnan.auctionproject.DTOs.Bids.BidRequest;
+import com.adnan.auctionproject.DTOs.Bids.BidResponse;
 import com.adnan.auctionproject.Entity.Auction;
 import com.adnan.auctionproject.Entity.AuctionStatus;
 import com.adnan.auctionproject.Entity.Bid;
@@ -11,7 +11,6 @@ import com.adnan.auctionproject.Repository.BidRepository;
 import com.adnan.auctionproject.Repository.UserRepository;
 import jakarta.transaction.Transactional;
 import lombok.AllArgsConstructor;
-import org.springframework.messaging.simp.SimpMessagingTemplate;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;

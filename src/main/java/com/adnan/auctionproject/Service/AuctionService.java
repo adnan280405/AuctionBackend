@@ -1,9 +1,9 @@
 package com.adnan.auctionproject.Service;
 
-import com.adnan.auctionproject.DTOs.AuctionRequest;
-import com.adnan.auctionproject.DTOs.AuctionResponse;
-import com.adnan.auctionproject.DTOs.UpdateAuctionRequest;
-import com.adnan.auctionproject.DTOs.WinnerResponse;
+import com.adnan.auctionproject.DTOs.Auction.AuctionRequest;
+import com.adnan.auctionproject.DTOs.Auction.AuctionResponse;
+import com.adnan.auctionproject.DTOs.Auction.UpdateAuctionRequest;
+import com.adnan.auctionproject.DTOs.User.WinnerResponse;
 import com.adnan.auctionproject.Entity.Auction;
 import com.adnan.auctionproject.Entity.AuctionStatus;
 import com.adnan.auctionproject.Entity.Bid;

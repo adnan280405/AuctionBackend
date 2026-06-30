@@ -1,4 +1,4 @@
-package com.adnan.auctionproject.DTOs;
+package com.adnan.auctionproject.DTOs.User;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,7 +7,9 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class WinnerResponse {
+public class UserRequest {
     private String username;
-    private Double amount;
+    private String email;
+    private String password;
+    private String role;
 }

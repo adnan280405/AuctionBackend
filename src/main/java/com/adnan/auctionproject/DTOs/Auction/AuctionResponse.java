@@ -1,4 +1,4 @@
-package com.adnan.auctionproject.DTOs;
+package com.adnan.auctionproject.DTOs.Auction;
 
 import com.adnan.auctionproject.Entity.AuctionStatus;
 import lombok.AllArgsConstructor;

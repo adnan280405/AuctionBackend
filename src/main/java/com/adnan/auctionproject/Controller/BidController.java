@@ -1,12 +1,10 @@
 package com.adnan.auctionproject.Controller;
 
-import com.adnan.auctionproject.DTOs.BidRequest;
-import com.adnan.auctionproject.DTOs.BidResponse;
+import com.adnan.auctionproject.DTOs.Bids.BidRequest;
+import com.adnan.auctionproject.DTOs.Bids.BidResponse;
 import com.adnan.auctionproject.Entity.Bid;
 import com.adnan.auctionproject.Service.BidService;
 import lombok.AllArgsConstructor;
-import lombok.RequiredArgsConstructor;
-import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.adnan.auctionproject.DTOs;
+package com.adnan.auctionproject.DTOs.Bids;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

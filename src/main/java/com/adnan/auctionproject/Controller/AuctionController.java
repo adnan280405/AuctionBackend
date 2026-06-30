@@ -1,13 +1,11 @@
 package com.adnan.auctionproject.Controller;
 
-import com.adnan.auctionproject.DTOs.AuctionRequest;
-import com.adnan.auctionproject.DTOs.AuctionResponse;
-import com.adnan.auctionproject.DTOs.UpdateAuctionRequest;
-import com.adnan.auctionproject.DTOs.WinnerResponse;
+import com.adnan.auctionproject.DTOs.Auction.AuctionRequest;
+import com.adnan.auctionproject.DTOs.Auction.AuctionResponse;
+import com.adnan.auctionproject.DTOs.Auction.UpdateAuctionRequest;
+import com.adnan.auctionproject.DTOs.User.WinnerResponse;
 import com.adnan.auctionproject.Service.AuctionService;
 import lombok.AllArgsConstructor;
-import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
